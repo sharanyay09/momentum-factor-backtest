@@ -1,4 +1,4 @@
-# momentum-factor-backtest# Momentum Factor Backtesting Engine (NSE)
+# Momentum-factor-backtest# Momentum Factor Backtesting Engine (NSE)
 
 A long-only 12-month price momentum backtest on 40 NSE-listed stocks, built in Python (pandas) with monthly rebalancing and transaction cost modeling.
 
